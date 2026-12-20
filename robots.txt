@@ -1,4 +1,4 @@
-# Service-BB – Smart Home Dinslaken
+# Service-BB – Smart Home Gelsenkirchen
 # https://www.brajanbiegalski.com
 
 User-agent: *
